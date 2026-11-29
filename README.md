@@ -3,11 +3,11 @@
 > 🤖 Auto-collected by GitHub Actions.
 > Market: zh-CN
 
-## 📅 Today (2026-11-28)
+## 📅 Today (2026-11-29)
 
-![捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> **捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)**
+> **俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)**
 
 ## 🗄️ Archives
 - [View Archives](archives/)
