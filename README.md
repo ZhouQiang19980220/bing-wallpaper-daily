@@ -3,11 +3,11 @@
 > 🤖 Auto-collected by GitHub Actions.
 > Market: zh-CN
 
-## 📅 Today (2026-12-18)
+## 📅 Today (2026-12-19)
 
-![韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> **韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)**
+> **两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)**
 
 ## 🗄️ Archives
 - [View Archives](archives/)
