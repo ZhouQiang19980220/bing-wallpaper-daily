@@ -3,11 +3,11 @@
 > 🤖 Auto-collected by GitHub Actions.
 > Market: zh-CN
 
-## 📅 Today (2026-12-28)
+## 📅 Today (2026-12-29)
 
-![萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> **萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)**
+> **巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)**
 
 ## 🗄️ Archives
 - [View Archives](archives/)
