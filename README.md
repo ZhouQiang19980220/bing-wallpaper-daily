@@ -3,11 +3,11 @@
 > 🤖 Auto-collected by GitHub Actions.
 > Market: zh-CN
 
-## 📅 Today (2026-12-29)
+## 📅 Today (2026-12-30)
 
-![巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> **巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)**
+> **卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)**
 
 ## 🗄️ Archives
 - [View Archives](archives/)
